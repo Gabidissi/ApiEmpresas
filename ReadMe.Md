@@ -30,9 +30,9 @@ A API realiza o cadastro, consulta, atualização e exclusão (CRUD) de **Empres
 - Atualizar funcionário
 - Excluir Funcionário
 
-## ▶️ Como executar o projeto
+## Como executar o projeto
 
-### 📋 Pré-requisitos
+### Pré-requisitos
 
 Antes de iniciar, verifique se você possui instalado:
 
